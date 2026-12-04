@@ -10,9 +10,9 @@ int main()
   //-------------------
 
 
-    float volume = 4 / 3 * PI * radius ** 3;
+    float volume = 4.0 / 3 * PI * radius * radius * radius;
 
-    printf("The volume of this sphere is %f", volume);
+    printf("The volume of this sphere is %.2f", volume);
 
   
   return 0;
